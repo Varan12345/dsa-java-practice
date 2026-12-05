@@ -28,8 +28,6 @@
         }
         
         return closestSum;
-    
-        //
     }
     
 }
