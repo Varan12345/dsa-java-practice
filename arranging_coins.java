@@ -13,8 +13,5 @@ class Solution {
             }
         }
         return right;
-
-        //
-
     }
 }
